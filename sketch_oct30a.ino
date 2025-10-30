@@ -45,7 +45,7 @@ void loop() {
     display.drawLine(0, 10, 128, 10, SSD1306_WHITE);
     
     // Значение WPM
-    display.setTextSize(3);
+    display.setTextSize(2);
     display.setCursor(0, 15);
     
     // Центрирование текста
@@ -57,7 +57,7 @@ void loop() {
     display.println(wpmString);
     
     // Единица измерения
-    display.setTextSize(1);
+    display.setTextSize(2);
     display.setCursor(display.getCursorX() + 5, display.getCursorY() - 8);
     display.println("WPM");
     
